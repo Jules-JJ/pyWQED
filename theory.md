@@ -13,13 +13,13 @@ Here we set $n_{1}=n_{\text{f}} \approx 1.45$.
 
 For $r > a$  and  $r' > a$, with $a$ the nanofiber's radius:
 
-$$
+```math
 \begin{aligned}
 \overline{\textbf{G}}(\textbf{r}, \textbf{r}', \omega) = \overline{\textbf{G}}_{\text{sc}}(\textbf{r}, \textbf{r}', \omega) = & \frac{\text{i}}{8\pi} \sum_{\nu = -\infty}^{\infty} \int_{-\infty}^{\infty} \frac{d\beta}{\eta_2^2} \\
 	& \left\{ \left[R_{MM} \textbf{M}_{\nu}^{(1)}(\beta, \eta_{2}, \textbf{r}) + R_{MN} \textbf{N}_{\nu}^{(1)}(\beta, \eta_{2}, \textbf{r}) \right] \otimes \textbf{M}_{\nu}^{*(1)}(\beta, \eta_{2}, \textbf{r}') \right. \\ 
 	& \left. + \left[ R_{NN} \textbf{N}_{\nu}^{(1)}(\beta, \eta_{2}, \textbf{r}) + R_{NM} \textbf{M}_{\nu}^{(1)}(\beta, \eta_{2}, \textbf{r}) \right] \otimes \textbf{N}_{\nu}^{*(1)}(\beta, \eta_{2}, \textbf{r}')\right\}
 \end{aligned}
-$$
+```
 
 $\eta_2 = i\sqrt{\beta^2 - k_2^2}$ and $k_2 = \omega/c$, we take this choice because we want $Im(\eta_2)>0$, in order to have decaying fields outside the fiber for $` k_2 < \beta < k_1 `$.
 
@@ -34,10 +34,10 @@ $\beta$ : projection of $\textbf{k}$ over the nanofiber's axis.
 
 For $r < a$  and  $r' > a$, with $a$ the nanofiber's radius:
 
-$$
+```math
 \begin{aligned}
 \overline{\textbf{G}}(\textbf{r}, \textbf{r}', \omega) = \overline{\textbf{G}}_{\text{t}}(\textbf{r}, \textbf{r}', \omega) =  & \frac{\text{i}}{8\pi} \sum_{\nu = -\infty}^{\infty} \int_{-\infty}^{\infty} \frac{d\beta}{\eta_2^2}\\
 		& \left\{ \left[T_{MM} \textbf{M}_{\nu}(\beta, \eta_{1}, \textbf{r}) + T_{MN} \textbf{N}_{\nu}(\beta, \eta_{1}, \textbf{r}) \right] \otimes \textbf{M}_{\nu}^{*(1)}(\beta, \eta_{2}, \textbf{r}') \right. \\ 
 		& \left. + \left[ T_{NN} \textbf{N}_{\nu}(\beta, \eta_{1}, \textbf{r}) + T_{NM} \textbf{M}_{\nu}(\beta, \eta_{1}, \textbf{r}) \right] \otimes \textbf{N}_{\nu}^{*(1)}(\beta, \eta_{2}, \textbf{r}')\right\} 
 \end{aligned}
-$$
+```
