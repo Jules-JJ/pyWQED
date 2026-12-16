@@ -21,6 +21,7 @@ If you would like to know more about the author of this project ...
 <!--## Features -->
 
 ## Examples
+The primary purpose of `pyWQED` is to study atom-light interactions, so many of the code examples will be on this topic. However, the library can be used in other scenarios in which the guided $`\mathbf{G}^{(g)}`$ and radiative $`\mathbf{G}^{(r)}`$ contibutions to the Green’s tensor of an optical fiber need to be considered separately.
 
 ## Possible future work
 
