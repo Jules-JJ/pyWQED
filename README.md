@@ -18,7 +18,7 @@ DOI : 10.1088/1402-4896/aebdd8
 
 If you would like to know more about the author of this project ...
 
-## Features
+<!--## Features -->
 
 ## Examples
 
@@ -28,7 +28,9 @@ If you would like to know more about the author of this project ...
 - Include lossy material
 
 ## License
+MIT License
 
+<!--
 ```{toctree}
 Welcome page <self>
 contact.rst
@@ -36,3 +38,4 @@ overview.md
 theory.md
 examples.md
 ```
+-->
